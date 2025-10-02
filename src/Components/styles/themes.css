@@ -1,0 +1,12 @@
+.theme-one {
+    @apply bg-white text-gray-800;
+  }
+  
+  .theme-two {
+    @apply bg-gray-900 text-white;
+  }
+  
+  .theme-three {
+    @apply bg-yellow-100 text-gray-800;
+  }
+  
